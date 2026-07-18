@@ -1,0 +1,115 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* FreshBite design tokens */
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-cream: var(--cream);
+  --color-brand-dark: var(--brand-dark);
+  --color-brand-warm: var(--brand-warm);
+  --font-display: "Fraunces", ui-serif, Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --shadow-glow: 0 12px 40px -12px color-mix(in oklab, var(--primary) 55%, transparent);
+  --shadow-card: 0 4px 24px -8px color-mix(in oklab, var(--brand-dark) 18%, transparent);
+}
+
+:root {
+  --radius: 0.9rem;
+  /* Cream */
+  --background: oklch(0.985 0.014 78);
+  --foreground: oklch(0.24 0.04 40);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.24 0.04 40);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.24 0.04 40);
+  /* Warm orange #FF6B35 */
+  --primary: oklch(0.7 0.19 42);
+  --primary-foreground: oklch(0.99 0.01 80);
+  --secondary: oklch(0.95 0.03 72);
+  --secondary-foreground: oklch(0.28 0.05 40);
+  --muted: oklch(0.955 0.02 72);
+  --muted-foreground: oklch(0.5 0.04 45);
+  --accent: oklch(0.92 0.06 72);
+  --accent-foreground: oklch(0.28 0.06 40);
+  --destructive: oklch(0.58 0.22 27);
+  --destructive-foreground: oklch(0.99 0.01 80);
+  --border: oklch(0.9 0.03 72);
+  --input: oklch(0.92 0.02 72);
+  --ring: oklch(0.7 0.19 42 / 40%);
+  --cream: oklch(0.985 0.02 82);
+  --brand-dark: oklch(0.24 0.045 40);
+  --brand-warm: oklch(0.78 0.16 60);
+}
+
+.dark {
+  --background: oklch(0.24 0.045 40);
+  --foreground: oklch(0.98 0.015 80);
+  --card: oklch(0.28 0.05 40);
+  --card-foreground: oklch(0.98 0.015 80);
+  --popover: oklch(0.28 0.05 40);
+  --popover-foreground: oklch(0.98 0.015 80);
+  --primary: oklch(0.72 0.19 42);
+  --primary-foreground: oklch(0.99 0.01 80);
+  --secondary: oklch(0.32 0.04 40);
+  --secondary-foreground: oklch(0.98 0.015 80);
+  --muted: oklch(0.32 0.04 40);
+  --muted-foreground: oklch(0.75 0.03 60);
+  --accent: oklch(0.36 0.06 42);
+  --accent-foreground: oklch(0.98 0.015 80);
+  --destructive: oklch(0.65 0.2 27);
+  --destructive-foreground: oklch(0.99 0.01 80);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.72 0.19 42 / 40%);
+}
+
+@layer base {
+  * { border-color: var(--color-border); }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv02";
+  }
+  h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
+}
+
+@utility shadow-glow { box-shadow: var(--shadow-glow); }
+@utility shadow-card { box-shadow: var(--shadow-card); }
+
+@utility bg-warm-gradient {
+  background-image: linear-gradient(135deg, oklch(0.72 0.19 42), oklch(0.82 0.16 60));
+}
+@utility text-warm-gradient {
+  background-image: linear-gradient(135deg, oklch(0.7 0.19 42), oklch(0.82 0.16 60));
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
