@@ -264,21 +264,6 @@ Checkout Page
 Mobile View
 ```
 
----
-
-# 🌐 Live Demo
-
-**Live Website**
-
-> Add your deployed Netlify/Vercel/GitHub Pages link here.
-
-Example
-
-```
-https://freshbite-food-delivery.vercel.app
-```
-
----
 
 # 💻 GitHub Repository
 
