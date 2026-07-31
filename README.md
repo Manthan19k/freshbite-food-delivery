@@ -1,194 +1,350 @@
 # 🍔 FreshBite – Online Food Ordering Website
 
-A modern and responsive food ordering website built using **React, TypeScript, Tailwind CSS, and Vite**. FreshBite provides an intuitive online food ordering experience where users can browse restaurants, explore menus, add items to their cart, and complete a simulated checkout process.
+<div align="center">
 
-> Developed as part of the **Data Alcott Systems – Free Web Development Internship**.
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue?logo=typescript)
+![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-4.0-38B2AC?logo=tailwind-css)
+![Vite](https://img.shields.io/badge/Vite-Latest-646CFF?logo=vite)
+![License](https://img.shields.io/badge/License-Educational-green)
 
----
+### 🍕 A Modern & Responsive Food Ordering Platform
 
-## 📌 Project Overview
+*Developed as part of the **Data Alcott Systems – Free Web Development Internship***
 
-FreshBite is a frontend-based food delivery application that simulates a real-world online food ordering platform. The project focuses on creating a clean UI, responsive design, and smooth user experience without using a backend or database.
 
----
-
-## ✨ Features
-
-- 🏠 Modern Landing Page
-- 🍕 Restaurant Listing
-- 📖 Interactive Menu Page
-- 🛒 Shopping Cart
-- ➕ Add / Remove Items
-- 🔢 Quantity Adjustment
-- 💰 Automatic Price Calculation
-- 💳 Checkout Page
-- ✅ Order Confirmation
-- 📱 Fully Responsive Design
-- 🎨 Attractive UI & Animations
-- 🔍 Food Categories
-- 📞 Contact Section
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+# 📖 About the Project
+
+**FreshBite** is a modern frontend-based food ordering website that simulates the experience of popular food delivery platforms like **Swiggy**, **Zomato**, and **Uber Eats**.
+
+The application allows users to browse restaurants, explore food menus, add items to the shopping cart, adjust quantities, review their orders, and proceed through a simulated checkout process.
+
+This project emphasizes responsive design, reusable React components, clean UI/UX, and frontend application development using modern technologies.
+
+---
+
+# ✨ Features
+
+## 🏠 Home Page
+
+- Beautiful Hero Section
+- Featured Food Categories
+- Promotional Offers
+- Trending Restaurants
+- Popular Dishes
+
+---
+
+## 🍽 Restaurant Listing
+
+- Restaurant Cards
+- Cuisine Categories
+- Ratings
+- Price Information
+- Responsive Grid Layout
+
+---
+
+## 📋 Menu Page
+
+- Food Images
+- Dish Description
+- Price
+- Food Categories
+- Add to Cart Button
+
+---
+
+## 🛒 Shopping Cart
+
+- Add Items
+- Remove Items
+- Quantity Increment
+- Quantity Decrement
+- Dynamic Price Calculation
+- Order Summary
+
+---
+
+## 💳 Checkout
+
+- Customer Details
+- Delivery Address
+- Payment Method (Simulation)
+- Order Review
+
+---
+
+## ✅ Order Confirmation
+
+- Success Screen
+- Order Summary
+- Delivery Information
+
+---
+
+## 📞 Contact Page
+
+- Contact Form
+- Contact Details
+- Business Hours
+- Location Information
+
+---
+
+# 🚀 Tech Stack
 
 ### Frontend
 
 - React
 - TypeScript
-- Vite
-- Tailwind CSS
 - HTML5
 - CSS3
+- Tailwind CSS
 - JavaScript
+- Vite
 
 ---
 
-## 📂 Project Structure
+# 📁 Folder Structure
 
 ```
-FreshBite/
+FreshBite
 │
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── assets/
-│   ├── hooks/
-│   ├── data/
-│   ├── styles/
-│   └── App.tsx
+├── public
 │
-├── public/
+├── src
+│   ├── assets
+│   ├── components
+│   ├── hooks
+│   ├── pages
+│   ├── data
+│   ├── styles
+│   ├── App.tsx
+│   └── main.tsx
+│
 ├── package.json
 ├── vite.config.ts
+├── tsconfig.json
 └── README.md
 ```
 
 ---
 
-## 🚀 Getting Started
+# 🎨 Design Highlights
 
-### Clone the Repository
+- 🍊 Warm Orange Theme
+- 🍔 Food-Focused UI
+- 📱 Fully Responsive
+- 🎯 Modern User Experience
+- ✨ Smooth Animations
+- 💻 Clean Layout
+- ⚡ Fast Performance
+
+---
+
+# 📱 Responsive Design
+
+The website is optimized for
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile Devices
+
+---
+
+# ⚙️ Installation
+
+Clone the repository
 
 ```bash
 git clone https://github.com/Manthan19k/freshbite-food-delivery.git
 ```
 
-### Navigate to the Project
+Move inside the project
 
 ```bash
 cd freshbite-food-delivery
 ```
 
-### Install Dependencies
+Install dependencies
 
 ```bash
 npm install
 ```
 
-### Run Development Server
+Run development server
 
 ```bash
 npm run dev
 ```
 
-The application will start on:
+Build for production
 
+```bash
+npm run build
 ```
-http://localhost:8080
+
+Preview production build
+
+```bash
+npm run preview
 ```
 
 ---
 
-## 📸 Website Pages
+# 🛠 Project Functionalities
 
-- Home
-- Restaurants
-- Menu
-- Cart
-- Checkout
-- Order Confirmation
-- Contact
-
----
-
-## 🎨 Design Highlights
-
-- Warm Orange Theme
-- Clean & Modern Layout
-- Responsive UI
-- Smooth Navigation
-- Interactive Components
-- Mobile Friendly
+- Browse Restaurants
+- Explore Food Menus
+- Add Food to Cart
+- Remove Items
+- Update Quantity
+- Calculate Total Amount
+- Responsive Navigation
+- Interactive UI Components
+- Smooth Scrolling
+- Checkout Simulation
 
 ---
 
-## 📚 Learning Outcomes
+# 📚 Learning Outcomes
 
-During this project, I gained hands-on experience with:
+Through this project, I learned
 
 - React Component Architecture
 - TypeScript Fundamentals
 - State Management
 - Responsive Web Design
 - Tailwind CSS
-- User Interface Design
-- Shopping Cart Logic
+- Modern UI Development
+- Component Reusability
 - Git & GitHub Workflow
-- Vite Development Environment
+- Vite Development
+- Project Deployment
 
 ---
 
-## 🎯 Future Improvements
+# 🎯 Future Enhancements
 
-- Backend Integration
-- User Authentication
-- Payment Gateway
-- Order History
-- Wishlist
-- Restaurant Search
-- Live Order Tracking
-- Admin Dashboard
-- Database Integration
-
----
-
-## 👨‍💻 Author
-
-**Manthan Kumar**
-
-B.Tech Computer Science Engineering Student
-
-KCC Institute of Technology and Management
-
-📧 Email: your-email@example.com
-
-🔗 GitHub: https://github.com/Manthan19k
-
-🔗 LinkedIn: https://www.linkedin.com/in/manthan-kumar/
+- 🔐 User Authentication
+- ❤️ Wishlist
+- 💳 Payment Gateway Integration
+- 📦 Order Tracking
+- ⭐ Ratings & Reviews
+- 🔎 Advanced Search
+- 🎁 Coupon System
+- 🌙 Dark Mode
+- 🗄 Backend Integration
+- 🛢 Database Support
+- 👨‍💼 Admin Dashboard
 
 ---
 
-## 📄 Internship Details
+# 📸 Screenshots
 
-**Project:** FreshBite – Online Food Ordering
+Add screenshots here after deployment.
 
-**Task ID:** WD-EC-001
+```
+Home Page
 
-**Organization:** Data Alcott Systems
+Restaurant Listing
 
-**Internship:** Free Web Development Internship
+Menu Page
 
-**Domain:** Food & Restaurant E-Commerce
+Shopping Cart
+
+Checkout Page
+
+Mobile View
+```
 
 ---
 
-## ⭐ Support
+# 🌐 Live Demo
 
-If you found this project helpful, consider giving it a ⭐ on GitHub.
+**Live Website**
+
+> Add your deployed Netlify/Vercel/GitHub Pages link here.
+
+Example
+
+```
+https://freshbite-food-delivery.vercel.app
+```
 
 ---
 
-## 📜 License
+# 💻 GitHub Repository
 
-This project was developed for educational and internship purposes.
+```
+https://github.com/Manthan19k/freshbite-food-delivery
+```
+
+---
+
+# 📄 Internship Information
+
+| Field | Details |
+|-------|---------|
+| Project Name | FreshBite – Online Food Ordering |
+| Task ID | WD-EC-001 |
+| Organization | Data Alcott Systems |
+| Internship | Free Web Development Internship |
+| Domain | Food & Restaurant E-Commerce |
+
+---
+
+# 👨‍💻 Developer
+
+## Manthan Kumar
+
+**B.Tech Computer Science & Engineering Student**
+
+KCC Institute of Technology and Management (KCCITM), Greater Noida
+
+### Connect with Me
+
+- GitHub: https://github.com/Manthan19k
+- LinkedIn: https://www.linkedin.com/in/manthan-kumar-510b91333
+
+---
+
+# 🤝 Contributing
+
+Contributions, suggestions, and feedback are always welcome.
+
+Feel free to fork this repository and submit a pull request.
+
+---
+
+# ⭐ Show Your Support
+
+If you found this project useful,
+
+⭐ Star this repository on GitHub.
+
+It motivates me to build more amazing projects.
+
+---
+
+# 📜 License
+
+This project is developed for educational purposes as part of the **Data Alcott Systems Free Web Development Internship Program**.
+
+Commercial use is not intended.
+
+---
+
+<div align="center">
+
+### 🍕 FreshBite — Warm Meals, Delivered Fresh.
+
+Made with ❤️ by **Manthan Kumar**
+
+</div>
