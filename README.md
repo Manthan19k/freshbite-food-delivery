@@ -1,206 +1,194 @@
-# 🍔 FreshBite – Modern Food Delivery Web Application
+# 🍔 FreshBite – Online Food Ordering Website
 
-FreshBite is a modern, responsive food ordering web application built with **React**, **TypeScript**, **TanStack Router**, and **Tailwind CSS**. It provides a clean user experience for discovering restaurants, browsing menus, managing carts, and placing orders.
+A modern and responsive food ordering website built using **React, TypeScript, Tailwind CSS, and Vite**. FreshBite provides an intuitive online food ordering experience where users can browse restaurants, explore menus, add items to their cart, and complete a simulated checkout process.
 
-Designed with performance, scalability, and maintainability in mind.
+> Developed as part of the **Data Alcott Systems – Free Web Development Internship**.
+
+---
+
+## 📌 Project Overview
+
+FreshBite is a frontend-based food delivery application that simulates a real-world online food ordering platform. The project focuses on creating a clean UI, responsive design, and smooth user experience without using a backend or database.
 
 ---
 
 ## ✨ Features
 
-- 🏠 Beautiful Landing Page
-- 🍕 Browse Restaurants
-- 🍽️ Restaurant Detail Pages
-- 🔍 Search & Categories
-- ⭐ Featured Restaurants & Meals
+- 🏠 Modern Landing Page
+- 🍕 Restaurant Listing
+- 📖 Interactive Menu Page
 - 🛒 Shopping Cart
+- ➕ Add / Remove Items
+- 🔢 Quantity Adjustment
+- 💰 Automatic Price Calculation
 - 💳 Checkout Page
-- 👤 User Account Section
-- 🔐 Authentication Pages
-- 📞 Contact Page
-- ℹ️ About Page
+- ✅ Order Confirmation
 - 📱 Fully Responsive Design
-- ⚡ Fast Client-side Routing
-- 🎨 Modern UI Components
-- 🌙 Clean & Minimal Design
+- 🎨 Attractive UI & Animations
+- 🔍 Food Categories
+- 📞 Contact Section
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-- React 19
+
+- React
 - TypeScript
-- TanStack Router
-- TanStack Query
-
-### Styling
-- Tailwind CSS v4
-- Radix UI
-- Lucide React Icons
-
-### Forms & Validation
-- React Hook Form
-- Zod
-
-### Build Tool
 - Vite
-
-### Package Manager
-- Bun / npm
+- Tailwind CSS
+- HTML5
+- CSS3
+- JavaScript
 
 ---
 
 ## 📂 Project Structure
 
 ```
-src/
+FreshBite/
 │
-├── assets/
-├── components/
-│   ├── ui/
-│   ├── Layout.tsx
-│   └── Skeleton.tsx
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── assets/
+│   ├── hooks/
+│   ├── data/
+│   ├── styles/
+│   └── App.tsx
 │
-├── data/
-├── routes/
-│   ├── index.tsx
-│   ├── restaurants.tsx
-│   ├── restaurants.$id.tsx
-│   ├── product.$id.tsx
-│   ├── cart.tsx
-│   ├── checkout.tsx
-│   ├── account.tsx
-│   ├── auth.tsx
-│   ├── contact.tsx
-│   └── about.tsx
-│
-└── ...
+├── public/
+├── package.json
+├── vite.config.ts
+└── README.md
 ```
 
 ---
 
 ## 🚀 Getting Started
 
-### Clone the repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/freshbite.git
+git clone https://github.com/Manthan19k/freshbite-food-delivery.git
 ```
 
-### Navigate to the project
+### Navigate to the Project
 
 ```bash
-cd freshbite
+cd freshbite-food-delivery
 ```
 
-### Install dependencies
-
-Using npm
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-or Bun
-
-```bash
-bun install
-```
-
----
-
-## ▶️ Run Development Server
+### Run Development Server
 
 ```bash
 npm run dev
 ```
 
-or
-
-```bash
-bun run dev
-```
-
 The application will start on:
 
 ```
-http://localhost:5173
+http://localhost:8080
 ```
 
 ---
 
-## 📦 Build for Production
-
-```bash
-npm run build
-```
-
-or
-
-```bash
-bun run build
-```
-
----
-
-## 🔍 Preview Production Build
-
-```bash
-npm run preview
-```
-
----
-
-## 📸 Screens Included
+## 📸 Website Pages
 
 - Home
 - Restaurants
-- Restaurant Details
-- Product Details
+- Menu
 - Cart
 - Checkout
-- Authentication
-- User Account
+- Order Confirmation
 - Contact
-- About
 
 ---
 
-## 🎯 Goals
+## 🎨 Design Highlights
 
-- Deliver a modern food ordering experience
-- Maintain a scalable codebase
-- Follow reusable component architecture
-- Ensure responsive design across devices
-- Provide clean and intuitive UI/UX
-
----
-
-## 📱 Responsive
-
-The application is optimized for:
-
-- Desktop
-- Laptop
-- Tablet
-- Mobile Devices
+- Warm Orange Theme
+- Clean & Modern Layout
+- Responsive UI
+- Smooth Navigation
+- Interactive Components
+- Mobile Friendly
 
 ---
 
-## 📄 License
+## 📚 Learning Outcomes
 
-This project is licensed under the **MIT License**.
+During this project, I gained hands-on experience with:
+
+- React Component Architecture
+- TypeScript Fundamentals
+- State Management
+- Responsive Web Design
+- Tailwind CSS
+- User Interface Design
+- Shopping Cart Logic
+- Git & GitHub Workflow
+- Vite Development Environment
+
+---
+
+## 🎯 Future Improvements
+
+- Backend Integration
+- User Authentication
+- Payment Gateway
+- Order History
+- Wishlist
+- Restaurant Search
+- Live Order Tracking
+- Admin Dashboard
+- Database Integration
 
 ---
 
 ## 👨‍💻 Author
 
-**Ayush Kumar**
+**Manthan Kumar**
 
-- GitHub: https://github.com/Ayush-kcc-15
-- LinkedIn: https://www.linkedin.com/in/ayush-kumar-659ab0329
+B.Tech Computer Science Engineering Student
+
+KCC Institute of Technology and Management
+
+📧 Email: your-email@example.com
+
+🔗 GitHub: https://github.com/Manthan19k
+
+🔗 LinkedIn: https://www.linkedin.com/in/manthan-kumar/
 
 ---
 
-⭐ If you found this project useful, consider giving it a **Star** on GitHub!
+## 📄 Internship Details
+
+**Project:** FreshBite – Online Food Ordering
+
+**Task ID:** WD-EC-001
+
+**Organization:** Data Alcott Systems
+
+**Internship:** Free Web Development Internship
+
+**Domain:** Food & Restaurant E-Commerce
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
+
+---
+
+## 📜 License
+
+This project was developed for educational and internship purposes.
